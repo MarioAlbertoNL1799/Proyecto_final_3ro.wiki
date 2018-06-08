@@ -6,6 +6,7 @@
 6. Misión
 7. Visión
 8. Objetivo de la empresa
+9. Políticas de calidad
 9. Estructura orgánica
 10. Organigrama
 11. Descripción de funciones
