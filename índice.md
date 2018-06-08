@@ -5,7 +5,10 @@
 5. Atribuciones
 6. Misión
 7. Visión
-8. Estructura orgánica
-9. Organigrama
-10. Descripción de funciones
-11. Glosario
+8. Objetivo de la empresa
+9. Estructura orgánica
+10. Organigrama
+11. Descripción de funciones
+12. Glosario
+
+Anexo: Políticas Informáticas
