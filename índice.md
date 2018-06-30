@@ -1,4 +1,4 @@
-01. Código de ética y conducta
+01. Código de ética y conductas
 02. Introducción
 03. Antecedentes
 04. Marco Jurídico-Administrativo
