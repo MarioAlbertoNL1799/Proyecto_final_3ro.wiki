@@ -1,5 +1,5 @@
 1. Código de ética y conducta
-2- Introducción
+2. Introducción
 3. Antecedentes
 4. Marco Jurídico-Administrativo
 5. Atribuciones
